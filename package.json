@@ -8,11 +8,11 @@
         "dev": "vite"
     },
     "devDependencies": {
-        "@simplewebauthn/browser": "^14.0.0",
-        "@tailwindcss/vite": "^4.3.3",
-        "concurrently": "^10.0.6",
+        "@simplewebauthn/browser": "^14.2.0",
+        "@tailwindcss/vite": "^4.3.5",
+        "concurrently": "^10.1.0",
         "laravel-vite-plugin": "^3.2",
         "tailwindcss": "^4.0.0",
-        "vite": "^8.3.5"
+        "vite": "^8.4.2"
     }
 }
